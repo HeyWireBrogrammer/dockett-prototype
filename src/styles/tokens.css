@@ -1,0 +1,52 @@
+:root {
+  /* ── Backgrounds ── */
+  --bg-deep: #0A0B0E;
+  --bg-surface: #111318;
+  --bg-elevated: #181B22;
+  --bg-card: #1C1F28;
+  --bg-hover: #232733;
+
+  /* ── Semantic Colors ── */
+  --accent-blue: #4B8AFF;
+  --accent-green: #34D399;
+  --accent-amber: #FBBF24;
+  --accent-red: #F87171;
+  --accent-purple: #A78BFA;
+
+  /* ── Dim Variants (10-12% opacity) ── */
+  --accent-blue-dim: rgba(75, 138, 255, 0.12);
+  --accent-green-dim: rgba(52, 211, 153, 0.10);
+  --accent-amber-dim: rgba(251, 191, 36, 0.10);
+  --accent-red-dim: rgba(248, 113, 113, 0.10);
+  --accent-purple-dim: rgba(167, 139, 250, 0.10);
+
+  /* ── Text ── */
+  --text-primary: #E8E9EC;
+  --text-secondary: #8B8FA3;
+  --text-tertiary: #5C6070;
+
+  /* ── Borders ── */
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-medium: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  /* ── Radius ── */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+
+  /* ── Shadows ── */
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.3), 0 0 0 1px var(--border-subtle);
+  --shadow-elevated: 0 8px 32px rgba(0,0,0,0.4), 0 0 0 1px var(--border-subtle);
+  --shadow-glow-blue: 0 0 20px rgba(75,138,255,0.15);
+
+  /* ── Motion ── */
+  --transition-fast: 120ms ease;
+  --transition-base: 200ms ease;
+  --transition-smooth: 350ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ── Typography ── */
+  --font-sans: 'DM Sans', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
