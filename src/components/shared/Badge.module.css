@@ -1,0 +1,32 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+/* Type-based variants */
+.escalation, .critical {
+  color: var(--accent-red);
+  background: var(--accent-red-dim);
+}
+
+.review, .high, .config_drift {
+  color: var(--accent-amber);
+  background: var(--accent-amber-dim);
+}
+
+.info, .medium, .deadline {
+  color: var(--accent-blue);
+  background: var(--accent-blue-dim);
+}
+
+.resolved, .low {
+  color: var(--accent-green);
+  background: var(--accent-green-dim);
+}
