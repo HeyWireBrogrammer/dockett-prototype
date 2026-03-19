@@ -1,0 +1,122 @@
+.row {
+  display: grid;
+  grid-template-columns: 72px 28px 1fr auto;
+  align-items: start;
+  padding: 12px 0;
+  gap: 0 8px;
+}
+
+.newRow {
+  animation: fadeInDown 300ms ease;
+}
+
+/* ── Timestamp ── */
+.timestamp {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-tertiary);
+  text-align: right;
+  padding-top: 2px;
+  white-space: nowrap;
+}
+
+/* ── Dot Column ── */
+.dotColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 4px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.anomalyDot {
+  animation: anomalyPulse 2s ease-in-out infinite;
+}
+
+.line {
+  width: 1px;
+  flex: 1;
+  min-height: 20px;
+  background: var(--border-subtle);
+  margin-top: 4px;
+}
+
+/* ── Content ── */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tool {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-tertiary);
+  padding: 1px 6px;
+  background: var(--bg-deep);
+  border-radius: 3px;
+  white-space: nowrap;
+}
+
+.description {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ── Status Badge ── */
+.badge {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  align-self: start;
+  margin-top: 2px;
+}
+
+/* ── Animations ── */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes anomalyPulse {
+  0%, 100% { box-shadow: 0 0 4px rgba(248, 113, 113, 0.3); }
+  50% { box-shadow: 0 0 12px rgba(248, 113, 113, 0.6); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .newRow { animation: none; }
+  .anomalyDot { animation: none; }
+}
