@@ -1,0 +1,94 @@
+.message {
+  display: flex;
+  flex-direction: column;
+  max-width: 90%;
+  animation: fadeIn 200ms ease;
+}
+
+.user {
+  align-self: flex-end;
+}
+
+.assistant {
+  align-self: flex-start;
+}
+
+.bubble {
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  line-height: 1.5;
+}
+
+.user .bubble {
+  background: var(--accent-blue);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.assistant .bubble {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  border-bottom-left-radius: 4px;
+}
+
+.content {
+  font-size: 12px;
+}
+
+.content :global(strong) {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.content :global(code) {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 1px 4px;
+  background: var(--bg-deep);
+  border-radius: 3px;
+}
+
+.user .content :global(code) {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.paragraph {
+  margin: 0 0 6px;
+}
+
+.paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.listItem {
+  margin: 0 0 4px;
+  padding-left: 4px;
+  list-style: none;
+}
+
+.listItem::before {
+  content: '•';
+  margin-right: 6px;
+  color: var(--text-tertiary);
+}
+
+.user .listItem::before {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.sources {
+  font-size: 10px;
+  color: var(--text-tertiary);
+  margin-top: 4px;
+  padding-left: 2px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .message { animation: none; }
+}

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import '../styles/globals.css';
 import { RailNav } from '@/components/shell/RailNav';
 import { Sidebar } from '@/components/shell/Sidebar';
+import { CerebroProvider } from '@/components/cerebro/CerebroProvider';
 import styles from './layout.module.css';
 
 export const metadata: Metadata = {
@@ -24,6 +25,7 @@ export default function RootLayout({
             {children}
           </main>
         </div>
+        <CerebroProvider />
       </body>
     </html>
   );
